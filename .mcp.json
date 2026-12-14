@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "cadcraft": {
+      "type": "stdio",
+      "command": "bash",
+      "args": ["scripts/cadcraft-mcp.sh"]
+    }
+  }
+}
